@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cairn — Support</title>
+<meta name="description" content="Support and help for Cairn — get 1% better every day, gently and privately." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
+<style>
+  :root{ --bg:#0c0b09; --soft:#18150f; --fg:#f4eee2; --muted:#9a917f; --gold:#d9b25c; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:radial-gradient(120% 70% at 50% -10%, rgba(217,178,92,.10), transparent 60%), var(--bg);
+    color:var(--fg);
+    font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;
+    line-height:1.6; min-height:100vh;
+    padding:64px 22px 80px;
+  }
+  .wrap{max-width:620px;margin:0 auto}
+  .serif{font-family:"Fraunces",Georgia,serif}
+  .kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  h1{font-size:40px;font-weight:600;line-height:1.08;margin:14px 0 10px}
+  .lede{font-size:17px;color:var(--fg);opacity:.85;font-style:italic;margin-bottom:46px}
+  h2{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:46px 0 18px}
+  .faq{border-top:1px solid rgba(217,178,92,.16)}
+  .faq details{border-bottom:1px solid rgba(217,178,92,.16);padding:6px 0}
+  .faq summary{cursor:pointer;list-style:none;padding:16px 4px;font-size:17px;font-weight:600;
+    display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--gold);font-size:22px;font-weight:400;flex:0 0 auto}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq p{padding:0 4px 18px;color:var(--fg);opacity:.82;font-size:15.5px}
+  .contact{margin-top:48px;background:var(--soft);border:1px solid rgba(217,178,92,.18);
+    border-radius:20px;padding:28px}
+  .contact .serif{font-size:22px;font-weight:600}
+  .contact p{color:var(--muted);font-size:15px;margin-top:8px}
+  .contact a{color:var(--gold);text-decoration:none;font-weight:600}
+  footer{margin-top:54px;color:var(--muted);font-size:13px;text-align:center}
+  footer .mark{color:var(--gold);font-weight:600}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker serif">Cairn</div>
+    <h1 class="serif">Help &amp; Support</h1>
+    <p class="lede">Get 1% better every day — gently, privately, at your own pace.</p>
+
+    <h2>Frequently asked</h2>
+    <div class="faq">
+      <details open>
+        <summary>What is Cairn?</summary>
+        <p>Cairn gives you one small, doable mission each day to help you grow 1% at a time. Pick a focus, do today's tiny step, reflect in a few words, and watch your journey grow. No streaks, no feed, no pressure.</p>
+      </details>
+      <details>
+        <summary>Is my data private?</summary>
+        <p>Yes — completely. Cairn has no account and works offline. Your reflections, photos and progress stay on your device and are never uploaded or shared. Nothing ever leaves your phone.</p>
+      </details>
+      <details>
+        <summary>How do I change my focus or language?</summary>
+        <p>Open the Profile tab. There you can switch your focus at any time (each focus keeps its own journey) and change the app language between English and Dutch.</p>
+      </details>
+      <details>
+        <summary>My reminders aren't showing up</summary>
+        <p>Make sure notifications are allowed: open iOS <strong>Settings → Cairn → Notifications</strong> and turn them on. You can set your daily reminder time in the Profile tab.</p>
+      </details>
+      <details>
+        <summary>How do I add a photo to a day?</summary>
+        <p>After you complete the day's mission, tap "Add a photo" in the reflection step. Photos are stored privately on your device and become part of your personal journey.</p>
+      </details>
+      <details>
+        <summary>I have feedback or found a bug</summary>
+        <p>I'd love to hear from you — every message helps make Cairn better. Just reach out by email below.</p>
+      </details>
+    </div>
+
+    <div class="contact">
+      <div class="serif">Get in touch</div>
+      <p>Questions, feedback, or anything at all — email me and I'll personally get back to you.</p>
+      <p><a href="mailto:rebuildwithinofficial@gmail.com">rebuildwithinofficial@gmail.com</a></p>
+    </div>
+
+    <footer><span class="mark">1%</span> &nbsp;Cairn — small steps, real growth.</footer>
+  </div>
+</body>
+</html>
